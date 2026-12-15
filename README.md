@@ -15,6 +15,9 @@ AutoElite is an Android application built using Kotlin that allows users to brow
 
 - Kotlin
 - Android SDK
+- Firebase Realtime Database
+- Firebase Authentication
+- Firebase Storage
 - Gradle
 - Android Studio  
 
